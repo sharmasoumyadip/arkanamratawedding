@@ -1,0 +1,2182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding Watch Selection — Arka &amp; Namrata</title>
+  <style>
+    :root {
+      --bg: #fcf6f6;
+      --surface: #ffffff;
+      --surface-subtle: #f8efef;
+      --ink: #2e2022;
+      --ink-secondary: #6a585b;
+      --ink-muted: #958386;
+      --gold: #a94e5a;
+      --gold-deep: #8d3c47;
+      --gold-soft: #f8ecee;
+      --gold-border: #e4c4c8;
+      --champagne: #cfa3a9;
+      --heart: #b43e4c;
+      --heart-bg: #fcf0f1;
+      --heart-border: #e8bfc4;
+      --border: #ecdada;
+      --shadow-sm: 0 1px 3px rgba(46, 32, 34, 0.035);
+      --shadow-md: 0 10px 30px rgba(141, 60, 71, 0.05);
+      --shadow-lg: 0 18px 46px rgba(141, 60, 71, 0.09);
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --serif: "Palatino Linotype", "Book Antiqua", "Georgia", "Cambria", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 85% 44% at 50% 0%, rgba(228, 188, 194, 0.36), transparent 72%),
+        linear-gradient(180deg, #fefafa 0%, var(--bg) 340px);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .site-header {
+      background: rgba(255, 250, 250, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 2px solid var(--gold-border);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 0;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.15rem;
+    }
+
+    .brand-eyebrow {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .site-title {
+      font-family: var(--serif);
+      font-size: clamp(1.45rem, 2.6vw, 2rem);
+      font-weight: 400;
+      margin: 0;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .brand-meta-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-meta {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .share-shortlist-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--gold-border);
+      background-color: var(--surface);
+      color: var(--gold-deep);
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .share-shortlist-btn:hover {
+      background-color: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--ink);
+    }
+
+    .share-shortlist-btn svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    /* 4-Tab Bar */
+    .tab-bar {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding-bottom: 0;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .tab-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 0.85rem 1.1rem;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+      border-radius: 8px 8px 0 0;
+    }
+
+    .tab-btn:hover {
+      color: var(--ink);
+      background-color: rgba(154, 123, 69, 0.05);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      color: var(--ink);
+      border-bottom-color: var(--gold);
+      font-weight: 600;
+    }
+
+    .tab-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.45rem;
+      height: 1.35rem;
+      padding: 0 0.42rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background-color: var(--surface-subtle);
+      color: var(--ink-secondary);
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .tab-btn[aria-selected="true"] .tab-count {
+      background-color: var(--gold-soft);
+      color: var(--gold);
+    }
+
+    .tab-btn.tab-shortlist .tab-heart-dot {
+      color: var(--heart);
+      font-size: 0.82rem;
+      line-height: 1;
+    }
+
+    /* Main Container */
+    .main-content {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4.5rem;
+    }
+
+    .collection-banner {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .collection-title {
+      font-family: var(--serif);
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 400;
+      margin: 0 0 0.35rem;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .collection-subtitle {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      max-width: 68ch;
+    }
+
+    .collection-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Watch List */
+    .watch-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+    }
+
+    /* Watch Card */
+    .watch-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 2rem;
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+      position: relative;
+    }
+
+    .watch-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold-border);
+    }
+
+    .watch-card.is-liked {
+      border-color: #ebd3d3;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .card-title-group {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .card-index-row {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.55rem;
+    }
+
+    .watch-index {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .model-badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      background-color: var(--surface-subtle);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      letter-spacing: 0.03em;
+    }
+
+    .watch-name {
+      font-family: var(--serif);
+      font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0 0 0.6rem;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .watch-description {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      max-width: 78ch;
+    }
+
+    /* Action Buttons (Heart + View Product) */
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+
+    .heart-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 42px;
+      padding: 0.55rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      color: var(--ink-secondary);
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .heart-btn:hover {
+      border-color: var(--heart-border);
+      background-color: var(--heart-bg);
+      color: var(--heart);
+    }
+
+    .heart-btn[aria-pressed="true"] {
+      border-color: var(--heart-border);
+      background-color: var(--heart-bg);
+      color: var(--heart);
+      font-weight: 600;
+    }
+
+    .heart-btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      transition: transform 0.18s ease;
+    }
+
+    .heart-btn:active svg {
+      transform: scale(0.84);
+    }
+
+    .view-product-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25rem;
+      min-height: 36px;
+      padding: 0.4rem 0.72rem;
+      border-radius: 999px;
+      background-color: transparent;
+      border: 1px solid transparent;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-decoration: none;
+      opacity: 0.58;
+      transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .view-product-btn:hover,
+    .view-product-btn:focus-visible {
+      opacity: 1;
+      color: var(--gold-deep);
+      background-color: var(--gold-soft);
+      border-color: var(--gold-border);
+    }
+
+    .product-link-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin: -0.95rem 0 1.45rem;
+      padding-top: 0.25rem;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .product-link-inline {
+      color: var(--gold-deep);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--gold-border);
+      font-weight: 500;
+      transition: color 0.18s ease, text-decoration-color 0.18s ease;
+    }
+
+    .product-link-inline:hover {
+      color: var(--ink);
+      text-decoration-color: var(--ink);
+    }
+
+    .wedding-divider {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--champagne);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+    }
+
+    .wedding-divider::before,
+    .wedding-divider::after {
+      content: "";
+      width: 22px;
+      height: 1px;
+      background-color: var(--gold-border);
+    }
+
+    /* Key Specs Grid */
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.85rem;
+      margin: 1.4rem 0 1.75rem;
+      padding: 1rem 1.15rem;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .spec-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .spec-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .spec-value {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .color-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1px solid rgba(0, 0, 0, 0.18);
+      flex-shrink: 0;
+    }
+
+    /* Gallery Grid */
+    .gallery-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.85rem;
+    }
+
+    .gallery-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .gallery-hint {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .image-tile {
+      position: relative;
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      aspect-ratio: 1 / 1;
+      padding: 0.55rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .image-tile:hover {
+      border-color: var(--gold);
+      box-shadow: 0 6px 18px rgba(154, 123, 69, 0.14);
+      transform: translateY(-2px);
+    }
+
+    .image-tile:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .image-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .image-tile:hover img {
+      transform: scale(1.04);
+    }
+
+    .angle-tag {
+      position: absolute;
+      bottom: 0.45rem;
+      right: 0.45rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: rgba(250, 248, 245, 0.92);
+      border: 1px solid var(--border);
+      padding: 0.12rem 0.42rem;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    /* Broken Image Fallback */
+    .image-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0.75rem;
+      background-color: var(--surface-subtle);
+      border-radius: var(--radius-sm);
+      color: var(--ink-secondary);
+      gap: 0.45rem;
+      cursor: default;
+    }
+
+    .image-fallback svg {
+      width: 24px;
+      height: 24px;
+      color: var(--ink-muted);
+      opacity: 0.75;
+    }
+
+    .image-fallback-text {
+      font-size: 0.74rem;
+      line-height: 1.35;
+      color: var(--ink-secondary);
+    }
+
+    .image-fallback-link {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--gold);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    .image-fallback-link:hover {
+      color: var(--ink);
+    }
+
+    /* Empty State */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 4rem 1.5rem;
+      text-align: center;
+      max-width: 640px;
+      margin: 2rem auto;
+    }
+
+    .empty-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 1.15rem;
+      border-radius: 50%;
+      background-color: var(--surface-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+    }
+
+    .empty-icon svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .empty-title {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      margin: 0 0 0.5rem;
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .empty-text {
+      margin: 0 auto 1.5rem;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      max-width: 44ch;
+    }
+
+    .empty-cta {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.65rem 1.35rem;
+      border-radius: 999px;
+      border: none;
+      background-color: var(--ink);
+      color: #ffffff;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.18s ease;
+    }
+
+    .empty-cta:hover {
+      background-color: var(--gold);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(18, 17, 15, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 102;
+    }
+
+    .lightbox-caption {
+      color: #f4f0e8;
+      min-width: 0;
+    }
+
+    .lightbox-watch-name {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 65vw;
+    }
+
+    .lightbox-meta {
+      font-size: 0.8rem;
+      color: rgba(244, 240, 232, 0.72);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 0.15rem;
+    }
+
+    .lightbox-open-original {
+      color: #e4c998;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-size: 0.78rem;
+    }
+
+    .lightbox-close {
+      appearance: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-size: 1.6rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .lightbox-stage {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      height: calc(100vh - 150px);
+      margin-top: 2.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-img-wrap {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    .lightbox-img-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-nav {
+      appearance: none;
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(26, 25, 23, 0.72);
+      color: #ffffff;
+      font-size: 1.75rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 103;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .lightbox-nav:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .lightbox-prev {
+      left: 1.25rem;
+    }
+
+    .lightbox-next {
+      right: 1.25rem;
+    }
+
+    .lightbox-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .lightbox-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.3);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lightbox-dot.is-active {
+      background: #e4c998;
+      width: 22px;
+      border-radius: 999px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: #ffffff;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 120;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 1.15rem 1rem 0;
+      }
+
+      .main-content {
+        padding: 1.75rem 1rem 3.5rem;
+      }
+
+      .watch-card {
+        padding: 1.35rem;
+      }
+
+      .card-header {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .card-actions {
+        width: 100%;
+      }
+
+      .heart-btn,
+      .view-product-btn {
+        flex: 1;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem;
+      }
+
+      .lightbox-nav {
+        width: 42px;
+        height: 42px;
+        font-size: 1.4rem;
+      }
+
+      .lightbox-prev {
+        left: 0.5rem;
+      }
+
+      .lightbox-next {
+        right: 0.5rem;
+      }
+
+      .lightbox-stage {
+        height: calc(100vh - 175px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <div>
+          <div class="brand-eyebrow">Arka &amp; Namrata · Wedding Edit</div>
+          <h1 class="site-title">The Wedding Watch Selection</h1>
+        </div>
+        <div class="brand-meta-group">
+          <div class="brand-meta" id="headerSummary"><span class="wedding-divider" aria-hidden="true">&#10022;</span>&nbsp;&nbsp;30 curated Titan timepieces</div>
+          <button type="button" class="share-shortlist-btn" id="shareShortlistBtn" title="Copy a shareable link containing your shortlisted watches for another device">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span>Share Shortlist</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="tab-bar" role="tablist" aria-label="Watch collections">
+        <button class="tab-btn" role="tab" id="tab-arka" aria-selected="true" data-tab="arka">
+          <span>For Arka</span>
+          <span class="tab-count" id="count-arka">16</span>
+        </button>
+        <button class="tab-btn" role="tab" id="tab-namrata" aria-selected="false" data-tab="namrata">
+          <span>For Namrata</span>
+          <span class="tab-count" id="count-namrata">14</span>
+        </button>
+        <button class="tab-btn tab-shortlist" role="tab" id="tab-shortlist-arka" aria-selected="false" data-tab="shortlist-arka">
+          <span class="tab-heart-dot" aria-hidden="true">&#9829;</span>
+          <span>Shortlisted for Arka (<span id="count-shortlist-arka">0</span>)</span>
+        </button>
+        <button class="tab-btn tab-shortlist" role="tab" id="tab-shortlist-namrata" aria-selected="false" data-tab="shortlist-namrata">
+          <span class="tab-heart-dot" aria-hidden="true">&#9829;</span>
+          <span>Shortlisted for Namrata (<span id="count-shortlist-namrata">0</span>)</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="collection-banner" aria-live="polite">
+      <div>
+        <h2 class="collection-title" id="collectionTitle">For Arka</h2>
+        <p class="collection-subtitle" id="collectionSubtitle">
+          Curated Titan men's timepieces featuring metal straps in gold, rose gold, or two-tone finishes paired with round blue or green dials.
+        </p>
+      </div>
+      <div class="collection-pill" id="collectionPill">13 watches</div>
+    </section>
+
+    <div id="watchContainer" class="watch-list"></div>
+  </main>
+
+  <footer class="site-footer">
+    Arka &amp; Namrata · Curated from official Titan India listings · Click any photograph to inspect full-screen · Shortlisted favorites save automatically in your browser and URL — tap Share Shortlist to open on another device.
+  </footer>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Watch photo viewer">
+    <div class="lightbox-topbar">
+      <div class="lightbox-caption">
+        <div class="lightbox-watch-name" id="lightboxWatchName"></div>
+        <div class="lightbox-meta">
+          <span id="lightboxCounter">1 / 1</span>
+          <a id="lightboxOriginalLink" class="lightbox-open-original" href="" target="_blank" rel="noopener noreferrer">Open original image &#8599;</a>
+          <span aria-hidden="true" style="opacity:0.4;">·</span>
+          <a id="lightboxProductLink" class="lightbox-open-original" style="opacity:0.45;" href="" target="_blank" rel="noopener noreferrer">Details &#8599;</a>
+        </div>
+      </div>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    </div>
+
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <div class="lightbox-stage">
+      <div class="lightbox-img-wrap" id="lightboxImgWrap"></div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+    <div class="lightbox-dots" id="lightboxDots"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "titan_watch_catalog_likes_v1";
+
+      const WATCH_DATA = {
+        arka: [
+          {
+            id: "10063BM01",
+            name: "Titan Neo Roman Analog with Green Dial Dual Tone Stainless Steel Strap Watch for Men",
+            model: "10063BM01",
+            url: "https://www.titan.co.in/product/titan-neo-roman-analog-with-green-dial-dual-tone-stainless-steel-strap-watch-for-men-10063bm01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned (silver & gold)",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Neo Roman analog timepiece pairing a classic green dial with a dual-tone silver and gold stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwca555506/images/Titan/Catalog/10063BM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw92ab7c4e/images/Titan/Catalog/10063BM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw6eab4908/images/Titan/Catalog/10063BM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwc511c244/images/Titan/Catalog/10063BM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwecab1649/images/Titan/Catalog/10063BM01_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "1870YM01",
+            name: "Titan Karishma Quartz Analog with Day and Date Green Dial Golden Stainless Steel Strap Watch For Men",
+            model: "1870YM01",
+            url: "https://www.titan.co.in/product/titan-karishma-quartz-analog-with-day-and-date-green-dial-golden-stainless-steel-strap-watch-for-men-1870ym01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Karishma quartz analog dress watch featuring day and date functionality, a rich green round dial, and a golden stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwfe2f28c6/images/Titan/Catalog/1870YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw3b0b9930/images/Titan/Catalog/1870YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8b629e61/images/Titan/Catalog/1870YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw1c781a38/images/Titan/Catalog/1870YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw190c604f/images/Titan/Catalog/1870YM01_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw4ac433dc/images/Titan/Catalog/1870YM01_6.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf89f1adc/images/Titan/Catalog/1870YM01_7.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7b3ca521/images/Titan/Catalog/1870YM01_8.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU90127KM02",
+            name: "Titan Opulent Blue Dial Quartz Multifunction Stainless Steel Strap Watch for Men",
+            model: "NU90127KM02",
+            url: "https://www.titan.co.in/product/titan-opulent-blue-dial-stainless-steel-strap-watch-for-men-90127km02.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned (silver & rose gold)",
+            dialColor: "Blue",
+            dialShape: "Round",
+            description: "Opulent quartz multifunction model contrasting a deep blue round dial against a two-toned silver and rose gold bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa27912ec/images/Titan/Catalog/90127KM02_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwe6f6c71e/images/Titan/Catalog/90127KM02_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw3fc2957e/images/Titan/Catalog/90127KM02_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw4a65c456/images/Titan/Catalog/90127KM02_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw69f9d2a0/images/Titan/Catalog/90127KM02_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwab04f2e8/images/Titan/Catalog/90127KM02_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU1829KM06",
+            name: "Titan Regalia Opulent Quartz Analog with Date Green Dial With Two Toned Stainless Steel Strap Watch For Men",
+            model: "NU1829KM06",
+            url: "https://www.titan.co.in/product/titan-regalia-opulent-quartz-analog-with-date-green-dial-watch-for-men-with-stainless-steel-strap-1829km06.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned (silver & rose gold)",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Regalia Opulent analog watch with date display, a green round dial, and a two-toned silver and rose gold stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw1823587c/images/Titan/Catalog/1829KM06_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0bedc101/images/Titan/Catalog/1829KM06_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw270cf3a8/images/Titan/Catalog/1829KM06_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf1b34868/images/Titan/Catalog/1829KM06_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5524a841/images/Titan/Catalog/1829KM06_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw2dbdb48c/images/Titan/Catalog/1829KM06_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU90189YM01",
+            name: "Titan Classique Suave Quartz Green Dial Golden Stainless Steel Mesh Strap Watch for Men",
+            model: "NU90189YM01",
+            url: "https://www.titan.co.in/product/titan-classic-suave-quartz-multifunction-green-dial-watch-for-men-with-golden-stainless-steel-strap-90189ym01.html",
+            strapMaterial: "Stainless Steel (mesh)",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round (listed as Special in specs, visually round)",
+            description: "Classique Suave edition finished with a sleek golden stainless steel mesh bracelet and green dial.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw6d18bbd6/images/Titan/Catalog/90189YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw4618139d/images/Titan/Catalog/90189YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf35ec902/images/Titan/Catalog/90189YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf3404418/images/Titan/Catalog/90189YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw59e6f074/images/Titan/Catalog/90189YM01_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU90127YM05",
+            name: "Titan Opulent Green Dial Quartz Multifunction Stainless Steel Strap Watch for Men",
+            model: "NU90127YM05",
+            url: "https://www.titan.co.in/product/titan-opulent-green-dial-stainless-steel-strap-watch-for-men-90127ym05.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Opulent multifunction timepiece pairing a green round dial with an all-golden stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5b68b19e/images/Titan/Catalog/90127YM05_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw4ca17696/images/Titan/Catalog/90127YM05_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw19e3dcce/images/Titan/Catalog/90127YM05_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8525c1e7/images/Titan/Catalog/90127YM05_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw36ee6af8/images/Titan/Catalog/90127YM05_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7319f8ff/images/Titan/Catalog/90127YM05_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU90127YM03",
+            name: "Titan Opulent Green Dial Analog Stainless Steel Strap Watch for Men",
+            model: "NU90127YM03",
+            url: "https://www.titan.co.in/product/titan-opulent-green-dial-stainless-steel-strap-watch-for-men-90127ym03.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Minimal Opulent analog watch showcasing a clean green round dial set on a golden stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw153cf299/images/Titan/Catalog/90127YM03_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwe7f62490/images/Titan/Catalog/90127YM03_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8651c1c0/images/Titan/Catalog/90127YM03_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0ede292f/images/Titan/Catalog/90127YM03_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw75310a90/images/Titan/Catalog/90127YM03_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf19a410b/images/Titan/Catalog/90127YM03_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "10049KM02",
+            name: "Titan Regalia Allure III Blue Dial Dress Watch for Men",
+            model: "10049KM02",
+            url: "https://www.titan.co.in/product/titan-regalia-allure-iii--quartz-analog-blue-dial-two-toned-stainless-steel-strap-watch-for-men-10049km02.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned (silver & rose gold)",
+            dialColor: "Blue",
+            dialShape: "Round",
+            description: "Regalia Allure III dress watch combining a blue round dial with a refined two-toned silver and rose gold bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw9f6e32b0/images/Titan/Catalog/10049KM02_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwd06cf5f7/images/Titan/Catalog/10049KM02_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwde465efb/images/Titan/Catalog/10049KM02_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5f1a9eae/images/Titan/Catalog/10049KM02_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8211c2ea/images/Titan/Catalog/10049KM02_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "10049YM04",
+            name: "Titan Regalia Allure III Green Dial Dress Watch for Men",
+            model: "10049YM04",
+            url: "https://www.titan.co.in/product/titan-regalia-allure-iii--quartz-analog-green-dial-golden-stainless-steel-strap-watch-for-men-10049ym04.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Regalia Allure III dress watch pairing a green round dial with a polished golden stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf14e3e95/images/Titan/Catalog/10049YM04_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dweb8ac747/images/Titan/Catalog/10049YM04_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw98c6dc90/images/Titan/Catalog/10049YM04_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw39db0cde/images/Titan/Catalog/10049YM04_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa410dc9f/images/Titan/Catalog/10049YM04_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU90202BM01",
+            name: "Titan Elegance Analog with Date by Hand and Blue Dial Stainless Steel Two Toned Strap Watch for Men",
+            model: "NU90202BM01",
+            url: "https://www.titan.co.in/product/titan-elegance-quartz-analog-with-date-by-center-hand-blue-dial-two-toned-stainless-steel-strap-for-men-90202bm01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned (silver & gold)",
+            dialColor: "Blue",
+            dialShape: "Round",
+            description: "Elegance collection timepiece featuring center-hand date indication, a blue round dial, and a silver & gold stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw948abd47/images/Titan/Catalog/90202BM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0327d473/images/Titan/Catalog/90202BM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwda052803/images/Titan/Catalog/90202BM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwaabf2953/images/Titan/Catalog/90202BM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw39fd755c/images/Titan/Catalog/90202BM01_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf58a17da/images/Titan/Catalog/90202BM01_6.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw518a8d5d/images/Titan/Catalog/90202BM01_7.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5a0a5209/images/Titan/Catalog/90202BM01_8.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU1688KM05",
+            name: "Titan Regalia Premium Blue Dial Quartz Multifunction Stainless Steel Strap Watch for Men",
+            model: "NU1688KM05",
+            url: "https://www.titan.co.in/product/titan-regalia-premium-quartz-multifunction-blue-dial-watch-for-men-with-stainless-steel-strap-1688km05.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Blue",
+            dialShape: "Round",
+            description: "Regalia Premium quartz multifunction timepiece featuring a blue round dial on a golden stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw219981d5/images/Titan/Catalog/1688KM05_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw27949349/images/Titan/Catalog/1688KM05_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwcac1f153/images/Titan/Catalog/1688KM05_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw35618059/images/Titan/Catalog/1688KM05_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa527c725/images/Titan/Catalog/1688KM05_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw88b5fbe7/images/Titan/Catalog/1688KM05_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU1749YM01",
+            name: "Titan Regalia Sovereign Blue Dial Analog Stainless Steel Strap Watch for Men",
+            model: "NU1749YM01",
+            url: "https://www.titan.co.in/product/titan-blue-dial-analog-watch-for-men-1749ym01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Blue",
+            dialShape: "Round",
+            description: "Regalia Sovereign analog timepiece matching a deep blue round dial with a classic golden stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb7090811/images/Titan/Catalog/1749YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa02de257/images/Titan/Catalog/1749YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa8429390/images/Titan/Catalog/1749YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwece4a6f0/images/Titan/Catalog/1749YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb2ba05db/images/Titan/Catalog/1749YM01_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "10063YM01",
+            name: "Titan Neo Roman Analog with Green Dial Carnation Gold Stainless Steel Strap Watch for Men",
+            model: "10063YM01",
+            url: "https://www.titan.co.in/product/titan-neo-roman-analog-with-green-dial-carnation-gold-stainless-steel-strap-watch-for-men-10063ym01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Rose Gold (titled Carnation Gold)",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Neo Roman analog watch with a green round dial and a warm carnation / rose gold stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwca29d806/images/Titan/Catalog/10063YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwed5d5b21/images/Titan/Catalog/10063YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8468e45f/images/Titan/Catalog/10063YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwea24a204/images/Titan/Catalog/10063YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw987dfe3c/images/Titan/Catalog/10063YM01_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+                    "id": "10047YM01",
+                    "name": "Titan Regalia Allure Classic Day-Date Men's Dress Watch",
+                    "model": "10047YM01",
+                    "url": "https://www.titan.co.in/product/titan-regalia-allure-quartz-analog-green-dial-golden-mineral-glass-strap-watch-for-men-10047ym01.html?lang=en_IN",
+                    "strapMaterial": "Stainless Steel",
+                    "strapColor": "Golden",
+                    "dialColor": "Green",
+                    "dialShape": "Round",
+                    "description": "The Titan Regalia Allure blends timeless elegance with modern sophistication in a refined dress-watch design.",
+                    "images": [
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf1a6706f/images/Titan/Catalog/10047YM01_1.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb0d6fcdd/images/Titan/Catalog/10047YM01_2.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw1a420ebd/images/Titan/Catalog/10047YM01_3.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwba7f4cda/images/Titan/Catalog/10047YM01_4.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwee1f7139/images/Titan/Catalog/10047YM01_5.jpg?sw=800&sh=800"
+                    ]
+          },
+          {
+                    "id": "NU1875YM02",
+                    "name": "Titan Regalia Opulent Blue Dial Analog with Day and Date Metal Strap Watch for Men",
+                    "model": "NU1875YM02",
+                    "url": "https://www.titan.co.in/product/titan-regalia-opulent-quartz-analog-with-day-and-date-watch-for-men-with-yellow-colour-metal-strap-nu1875ym02.html?lang=en_IN",
+                    "strapMaterial": "Metal",
+                    "strapColor": "Yellow",
+                    "dialColor": "Blue",
+                    "dialShape": "Round",
+                    "description": "Titan Regalia Opulent quartz analog watch with day and date display paired with a yellow gold-toned metal strap.",
+                    "images": [
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa6b76cce/images/Titan/Catalog/1875YM02_1.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwef1f2350/images/Titan/Catalog/1875YM02_2.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0d45c9e2/images/Titan/Catalog/1875YM02_3.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw07548b62/images/Titan/Catalog/1875YM02_4.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw52416e2d/images/Titan/Catalog/1875YM02_5.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw41c29e9d/images/Titan/Catalog/1875YM02_6.jpg?sw=800&sh=800"
+                    ]
+          },
+          {
+                    "id": "NU1734KM01",
+                    "name": "Titan Men's Metropolitan Luxe: Multifunction Blue Dial with Two-Tone Stainless Steel Bracelet Watch",
+                    "model": "NU1734KM01",
+                    "url": "https://www.titan.co.in/product/titan-workwear-quartz-multifunction-watch-for-men-blue-dial-with-stainless-steel-strap-nu1734km01.html?lang=en_IN",
+                    "strapMaterial": "Stainless Steel",
+                    "strapColor": "Two Toned (listed as Silver in specs)",
+                    "dialColor": "Blue",
+                    "dialShape": "Round",
+                    "description": "Experience versatility with this multifunctional analog watch for men.",
+                    "images": [
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw3ab563cb/images/Titan/Catalog/1734KM01_1.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw3e767e4f/images/Titan/Catalog/1734KM01_2.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwfdf74ec5/images/Titan/Catalog/1734KM01_3.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8358d673/images/Titan/Catalog/1734KM01_4.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa36f10e8/images/Titan/Catalog/1734KM01_5.jpg?sw=800&sh=800"
+                    ]
+          }
+        ],
+        namrata: [
+          {
+            id: "NU95266WM01",
+            name: "Titan Raga Showstopper Quartz Analog Blue Dial Rose Gold Metal Strap Watch For Women",
+            model: "NU95266WM01",
+            url: "https://www.titan.co.in/product/titan-raga-showstopper-quartz-analog-watch-for-women-with-blue-dial-metal-strap-95266wm01.html",
+            strapMaterial: "Metal",
+            strapColor: "Rose Gold",
+            dialColor: "Blue",
+            dialShape: "Round",
+            description: "Raga Showstopper timepiece combining a luminous blue round dial with a refined rose gold metal bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwca18f5b5/images/Titan/Catalog/95266WM01_1.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa7d9554b/images/Titan/Catalog/95266WM01_2.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb826f8df/images/Titan/Catalog/95266WM01_3.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5c270247/images/Titan/Catalog/95266WM01_4.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw78481a3e/images/Titan/Catalog/95266WM01_5.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf02c76dc/images/Titan/Catalog/95266WM01_6.jpg"
+            ]
+          },
+          {
+            id: "NU95271YM01",
+            name: "Titan Raga Showstopper Quartz Analog Green Dial Metal Strap Watch for Women",
+            model: "NU95271YM01",
+            url: "https://www.titan.co.in/product/titan-raga-showstopper-quartz-analog-watch-for-women-with-green-dial-metal-strap-95271ym01.html",
+            strapMaterial: "Metal",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round (30.00 mm × 30.00 mm)",
+            description: "Petite Raga Showstopper watch featuring a 30 mm round green dial paired with a golden metal strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw48f23c82/images/Titan/Catalog/95271YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw72157516/images/Titan/Catalog/95271YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw37c8b963/images/Titan/Catalog/95271YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwd1643490/images/Titan/Catalog/95271YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw68a4c3a1/images/Titan/Catalog/95271YM01_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7c739c71/images/Titan/Catalog/95271YM01_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "95459YM01",
+            name: "Raga Showstopper Quartz Analog Green Dial Golden Metal Strap Watch For Women",
+            model: "95459YM01",
+            url: "https://www.titan.co.in/product/raga-showstopper-quartz-analog-green-dial-golden-metal-strap-watch-for-women-95459ym01.html",
+            strapMaterial: "Metal",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round (36 mm × 28 mm)",
+            description: "Raga Showstopper edition with a green round dial (36 mm × 28 mm) complemented by a sculpted golden metal strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0aade05b/images/Titan/Catalog/95459YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw35e3e1a6/images/Titan/Catalog/95459YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw6804e451/images/Titan/Catalog/95459YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw19ab042f/images/Titan/Catalog/95459YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw41ddd3a2/images/Titan/Catalog/95459YM01_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0dc42c3e/images/Titan/Catalog/95459YM01_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU2651WM05",
+            name: "Titan Neo Quartz Multifunction Green Dial Stainless Steel Strap Watch for Women",
+            model: "NU2651WM05",
+            url: "https://www.titan.co.in/product/titan-quartz-multifunction-watch-with-rose-gold-colour-strap-for-women-2651wm05.html",
+            strapMaterial: "Stainless Steel (mesh)",
+            strapColor: "Rose Gold",
+            dialColor: "Green",
+            dialShape: "Round (36.60 mm × 35 mm)",
+            description: "Neo multifunction timepiece pairing a green round dial (36.60 mm × 35 mm) with a sleek rose gold stainless steel mesh strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwdf124929/images/Titan/Catalog/2651WM05_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb0dff08f/images/Titan/Catalog/2651WM05_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw567fe75d/images/Titan/Catalog/2651WM05_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw92b9d216/images/Titan/Catalog/2651WM05_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7e824499/images/Titan/Catalog/2651WM05_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwffafcced/images/Titan/Catalog/2651WM05_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "95480YM01",
+            name: "Raga Showstopper Quartz Analog Green Dial Golden Metal Strap Watch For Women",
+            model: "95480YM01",
+            url: "https://www.titan.co.in/product/raga-showstopper-quartz-analog-green-dial-golden-metal-strap-watch-for-women-95480ym01.html",
+            strapMaterial: "Metal",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Oval / curved (listed as Special on Titan's spec sheet)",
+            description: "Graceful oval/curved Raga Showstopper silhouette featuring a green dial set on a golden metal bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwaa1be80a/images/Titan/Catalog/95480YM01_1.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw71537f33/images/Titan/Catalog/95480YM01_2.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw68b9c858/images/Titan/Catalog/95480YM01_3.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw0bc2f07a/images/Titan/Catalog/95480YM01_4.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw9277ca6a/images/Titan/Catalog/95480YM01_5.jpg",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw6eca0d8b/images/Titan/Catalog/95480YM01_6.jpg"
+            ]
+          },
+          {
+            id: "95435YM01",
+            name: "Titan Radiance Quartz Analog Green Dial Golden Stainless Steel Strap Watch For Women",
+            model: "95435YM01",
+            url: "https://www.titan.co.in/product/titan-radiance-quartz-analog-green-dial-golden-stainless-steel-strap-watch-for-women-95435ym01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round (34.5 mm × 30 mm; softly curved bezel)",
+            description: "Titan Radiance quartz analog watch pairing a softly curved bezel and green dial (34.5 mm × 30 mm) with a golden stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwcbdca1a0/images/Titan/Catalog/95435YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw14f947ad/images/Titan/Catalog/95435YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb9a666d6/images/Titan/Catalog/95435YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb5dccb93/images/Titan/Catalog/95435YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwfa84c144/images/Titan/Catalog/95435YM01_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw140ff645/images/Titan/Catalog/95435YM01_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU95174YM01",
+            name: "Titan Raga X Masaba Green Dial Analog Steel and Metal Strap Watch for Women",
+            model: "NU95174YM01",
+            url: "https://www.titan.co.in/product/titan-green-dial-analog-watch-for-women-95174ym01.html",
+            strapMaterial: "Steel and Metal",
+            strapColor: "Golden",
+            dialColor: "Green",
+            dialShape: "Round (26 mm × 25 mm)",
+            description: "Signature Raga X Masaba collaboration watch featuring a dainty 26 mm × 25 mm green round dial and golden steel-and-metal strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw1536d248/images/Titan/Catalog/95174YM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8d8bbc24/images/Titan/Catalog/95174YM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw9d27902b/images/Titan/Catalog/95174YM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw003cd3ee/images/Titan/Catalog/95174YM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw962e0eac/images/Titan/Catalog/95174YM01_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dweefe43a0/images/Titan/Catalog/95174YM01_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "95368KM01",
+            name: "Titan Workday Wonders Quartz Analog Blue Dial Two Toned Metal Strap Watch For Women",
+            model: "95368KM01",
+            url: "https://www.titan.co.in/product/titan-workday-wonders-quartz-analog-blue-dial-two-toned-metal-strap-watch-for-women-95368km01.html",
+            strapMaterial: "Metal",
+            strapColor: "Two Toned",
+            dialColor: "Blue",
+            dialShape: "Round (34.5 mm × 29 mm)",
+            description: "Workday Wonders watch with a versatile blue round dial (34.5 mm × 29 mm) and a two-toned metal bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb0721fb5/images/Titan/Catalog/95368KM01_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5ca46469/images/Titan/Catalog/95368KM01_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb2f4c6b0/images/Titan/Catalog/95368KM01_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw547c7e44/images/Titan/Catalog/95368KM01_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa54e760a/images/Titan/Catalog/95368KM01_5.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "2766KM02",
+            name: "Titan Purple Sports Fashion Quartz Analog Blue Dial Two Toned Stainless Steel Strap Watch For Women",
+            model: "2766KM02",
+            url: "https://www.titan.co.in/product/titan-purple-sports-fashion-quartz-analog-blue-dial-two-toned-stainless-steel-strap-watch-for-women-2766km02.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned",
+            dialColor: "Blue",
+            dialShape: "Round (42.5 mm × 36.50 mm)",
+            description: "Sporty statement watch from Titan Purple with a bold 42.5 mm × 36.50 mm blue round dial and two-toned stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwd41f26ac/images/Titan/Catalog/2766KM02_1.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw238b703d/images/Titan/Catalog/2766KM02_2.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwd5c49159/images/Titan/Catalog/2766KM02_3.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7e72049c/images/Titan/Catalog/2766KM02_4.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7ed996db/images/Titan/Catalog/2766KM02_5.jpg?sw=800&sh=800",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwce8e7338/images/Titan/Catalog/2766KM02_6.jpg?sw=800&sh=800"
+            ]
+          },
+          {
+            id: "NU95315KM03",
+            name: "Titan Purple Glamour Quartz Multifunction Green Dial Rose Gold Stainless Steel Strap Watch For Women",
+            model: "NU95315KM03",
+            url: "https://www.titan.co.in/product/titan-purple-glamour-quartz-multifunction-green-dial-rose-gold-stainless-steel-strap-watch-for-women-95315km03.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Rose Gold",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Purple Glamour multifunction model pairing a vibrant green round dial with a polished rose gold stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwa173297c/images/Titan/Catalog/95315KM03_1.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw289e7e18/images/Titan/Catalog/95315KM03_2.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwdcd683fa/images/Titan/Catalog/95315KM03_3.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf2e06c28/images/Titan/Catalog/95315KM03_4.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwf578d9f1/images/Titan/Catalog/95315KM03_5.jpg?sw=600&sh=600"
+            ]
+          },
+          {
+            id: "95429YM01",
+            name: "Titan Raga Spotlight Quartz Analog Blue Dial Golden Metal Strap Watch For Women",
+            model: "95429YM01",
+            url: "https://www.titan.co.in/product/titan-raga-spotlight-quartz-analog-blue-dial-golden-metal-strap-watch-for-women-95429ym01.html",
+            strapMaterial: "Metal",
+            strapColor: "Golden",
+            dialColor: "Blue",
+            dialShape: "Oval / curved (listed as Special on Titan's spec sheet)",
+            description: "Raga Spotlight timepiece with an oval/curved blue dial set against a gleaming golden metal strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw3e6f90f7/images/Titan/Catalog/95429YM01_1.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw46495941/images/Titan/Catalog/95429YM01_2.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw25d0306a/images/Titan/Catalog/95429YM01_3.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw88f8c6ab/images/Titan/Catalog/95429YM01_4.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw9355ea3f/images/Titan/Catalog/95429YM01_5.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw6be3920d/images/Titan/Catalog/95429YM01_6.jpg?sw=600&sh=600"
+            ]
+          },
+          {
+            id: "95396KM01",
+            name: "Titan Workday Edit Quartz Analog Green Dial Two Toned Stainless Steel Strap Watch For Women",
+            model: "95396KM01",
+            url: "https://www.titan.co.in/product/titan-workday-edit-quartz-analog-green-dial-two-toned-stainless-steel-strap-watch-for-women-95396km01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Two Toned",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Workday Edit everyday dress watch combining a green round dial with a refined two-toned stainless steel strap.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8d5b2c13/images/Titan/Catalog/95396KM01_1.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8cfea21d/images/Titan/Catalog/95396KM01_2.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw9797d0c4/images/Titan/Catalog/95396KM01_3.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw47b460c4/images/Titan/Catalog/95396KM01_4.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw9cce9a25/images/Titan/Catalog/95396KM01_5.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw3714be56/images/Titan/Catalog/95396KM01_6.jpg?sw=600&sh=600"
+            ]
+          },
+          {
+            id: "95447WM01",
+            name: "Titan Glamour VI Quartz Analog Green Dial Rose Gold Stainless Steel Strap Watch For Women",
+            model: "95447WM01",
+            url: "https://www.titan.co.in/product/titan-glamour-vi-quartz-analog-green-dial-rose-gold-stainless-steel-strap-watch-for-women-95447wm01.html",
+            strapMaterial: "Stainless Steel",
+            strapColor: "Rose Gold",
+            dialColor: "Green",
+            dialShape: "Round",
+            description: "Glamour VI watch pairing a green round dial with a warm rose gold stainless steel bracelet.",
+            images: [
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw99be4fbf/images/Titan/Catalog/95447WM01_1.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw52ee7a1a/images/Titan/Catalog/95447WM01_2.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwb479877c/images/Titan/Catalog/95447WM01_3.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw1d84eb14/images/Titan/Catalog/95447WM01_4.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw28e7f349/images/Titan/Catalog/95447WM01_5.jpg?sw=600&sh=600",
+              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7e61868d/images/Titan/Catalog/95447WM01_6.jpg?sw=600&sh=600"
+            ]
+          },
+          {
+                    "id": "NU95373WM01",
+                    "name": "Titan Purple Glamour Quartz Analog Blue Dial Rose Gold Stainless Steel Strap Watch For Women",
+                    "model": "NU95373WM01",
+                    "url": "https://www.titan.co.in/product/titan-purple-glamour-quartz-analog-blue-dial-rose-gold-stainless-steel-strap-watch-for-women-nu95373wm01.html?lang=en_IN",
+                    "strapMaterial": "Stainless Steel",
+                    "strapColor": "Rose Gold",
+                    "dialColor": "Blue",
+                    "dialShape": "Round",
+                    "description": "Make a lasting impression with this rose gold bracelet watch, featuring a unique honeycomb-patterned fluid bracelet and a striking dark blue dial.",
+                    "images": [
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw58b31925/images/Titan/Catalog/95373WM01_1.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw028c1514/images/Titan/Catalog/95373WM01_2.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwff734725/images/Titan/Catalog/95373WM01_3.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwd268b58a/images/Titan/Catalog/95373WM01_4.jpg?sw=800&sh=800",
+                              "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw18304c2e/images/Titan/Catalog/95373WM01_5.jpg?sw=800&sh=800"
+                    ]
+          }
+        ]
+      };
+
+      const TAB_META = {
+        arka: {
+          title: "For Arka",
+          subtitle: "Curated Titan men's timepieces featuring metal straps in gold, rose gold, or two-tone finishes paired with round blue or green dials."
+        },
+        namrata: {
+          title: "For Namrata",
+          subtitle: "Curated Titan and Titan Raga women's timepieces featuring metal straps in gold, rose gold, or two-tone finishes paired with round or oval/curved blue or green dials."
+        },
+        "shortlist-arka": {
+          title: "Shortlisted for Arka",
+          subtitle: "Your favorited men's watches saved directly from the For Arka collection. Changes persist automatically in this browser."
+        },
+        "shortlist-namrata": {
+          title: "Shortlisted for Namrata",
+          subtitle: "Your favorited women's watches saved directly from the For Namrata collection. Changes persist automatically in this browser."
+        }
+      };
+
+      function getValidIds(collectionKey) {
+        return new Set(WATCH_DATA[collectionKey].map((w) => w.id));
+      }
+
+      function sanitizeLikes(rawState) {
+        const validArka = getValidIds("arka");
+        const validNam = getValidIds("namrata");
+        const arka = Array.isArray(rawState.arka)
+          ? [...new Set(rawState.arka.filter((id) => validArka.has(id)))]
+          : [];
+        const namrata = Array.isArray(rawState.namrata)
+          ? [...new Set(rawState.namrata.filter((id) => validNam.has(id)))]
+          : [];
+        return { arka, namrata };
+      }
+
+      function readLikesFromHash() {
+        try {
+          const hash = (window.location.hash || "").replace(/^#/, "");
+          if (!hash) return null;
+          const params = new URLSearchParams(hash);
+          if (!params.has("arka") && !params.has("namrata")) return null;
+          const parseList = (key) => {
+            const val = params.get(key);
+            if (!val) return [];
+            return val.split(",").map((s) => s.trim()).filter(Boolean);
+          };
+          return sanitizeLikes({
+            arka: parseList("arka"),
+            namrata: parseList("namrata")
+          });
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function buildShareHash(state) {
+        const params = new URLSearchParams();
+        if (state.arka.length > 0) params.set("arka", state.arka.join(","));
+        if (state.namrata.length > 0) params.set("namrata", state.namrata.join(","));
+        const str = params.toString();
+        return str ? `#${str}` : "";
+      }
+
+      function syncUrlHash(state) {
+        try {
+          const newHash = buildShareHash(state);
+          const base = window.location.href.split("#")[0];
+          window.history.replaceState(null, "", base + newHash);
+        } catch (err) {
+          // Ignore in restricted iframe contexts
+        }
+      }
+
+      function loadLikes() {
+        const fromHash = readLikesFromHash();
+        if (fromHash) {
+          try {
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(fromHash));
+          } catch (err) {
+            // Ignore storage restrictions
+          }
+          return { state: fromHash, loadedFromLink: true };
+        }
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { state: { arka: [], namrata: [] }, loadedFromLink: false };
+          return { state: sanitizeLikes(JSON.parse(raw)), loadedFromLink: false };
+        } catch (err) {
+          return { state: { arka: [], namrata: [] }, loadedFromLink: false };
+        }
+      }
+
+      function saveLikes(state) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Ignore storage quota or sandbox restrictions
+        }
+        syncUrlHash(state);
+      }
+
+      const initialLikes = loadLikes();
+      let liked = initialLikes.state;
+      let activeTab = "arka";
+      let lightboxState = { open: false, images: [], index: 0, title: "", model: "", productUrl: "" };
+      let toastTimer = null;
+
+      const watchContainer = document.getElementById("watchContainer");
+      const collectionTitle = document.getElementById("collectionTitle");
+      const collectionSubtitle = document.getElementById("collectionSubtitle");
+      const collectionPill = document.getElementById("collectionPill");
+      const countArka = document.getElementById("count-arka");
+      const countNamrata = document.getElementById("count-namrata");
+      const countShortlistArka = document.getElementById("count-shortlist-arka");
+      const countShortlistNamrata = document.getElementById("count-shortlist-namrata");
+      const tabButtons = Array.from(document.querySelectorAll(".tab-btn"));
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImgWrap = document.getElementById("lightboxImgWrap");
+      const lightboxWatchName = document.getElementById("lightboxWatchName");
+      const lightboxCounter = document.getElementById("lightboxCounter");
+      const lightboxOriginalLink = document.getElementById("lightboxOriginalLink");
+      const lightboxProductLink = document.getElementById("lightboxProductLink");
+      const lightboxClose = document.getElementById("lightboxClose");
+      const lightboxPrev = document.getElementById("lightboxPrev");
+      const lightboxNext = document.getElementById("lightboxNext");
+      const lightboxDots = document.getElementById("lightboxDots");
+      const toastEl = document.getElementById("toast");
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("is-visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove("is-visible");
+        }, 2100);
+      }
+
+      function getSwatchStyle(value) {
+        const v = String(value || "").toLowerCase();
+        if (v.includes("two toned") && v.includes("rose")) {
+          return "linear-gradient(135deg, #d8dadd 50%, #d4a088 50%)";
+        }
+        if (v.includes("two toned")) {
+          return "linear-gradient(135deg, #d8dadd 50%, #d4af37 50%)";
+        }
+        if (v.includes("rose gold") || v.includes("carnation")) {
+          return "#d4a088";
+        }
+        if (v.includes("gold")) {
+          return "#d4af37";
+        }
+        if (v.includes("green")) {
+          return "#1e5631";
+        }
+        if (v.includes("blue")) {
+          return "#1d4e89";
+        }
+        return "#9a7b45";
+      }
+
+      function createHeartIcon(filled) {
+        if (filled) {
+          return `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>`;
+        }
+        return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`;
+      }
+
+      function createFallbackElement(imageUrl, labelText) {
+        const wrap = document.createElement("div");
+        wrap.className = "image-fallback";
+        wrap.innerHTML = `
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+          <span class="image-fallback-text">${labelText || "Preview unavailable"}</span>
+        `;
+        const link = document.createElement("a");
+        link.className = "image-fallback-link";
+        link.href = imageUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Open Image ↗";
+        link.addEventListener("click", (e) => e.stopPropagation());
+        wrap.appendChild(link);
+        return wrap;
+      }
+
+      function updateCounts() {
+        countArka.textContent = WATCH_DATA.arka.length;
+        countNamrata.textContent = WATCH_DATA.namrata.length;
+        countShortlistArka.textContent = liked.arka.length;
+        countShortlistNamrata.textContent = liked.namrata.length;
+      }
+
+      function toggleLike(collectionKey, modelId) {
+        const list = liked[collectionKey];
+        const idx = list.indexOf(modelId);
+        let nowLiked = false;
+        if (idx === -1) {
+          list.push(modelId);
+          nowLiked = true;
+        } else {
+          list.splice(idx, 1);
+          nowLiked = false;
+        }
+        saveLikes(liked);
+        updateCounts();
+        renderActiveTab();
+        showToast(
+          nowLiked
+            ? `Added to Shortlisted for ${collectionKey === "arka" ? "Arka" : "Namrata"}`
+            : `Removed from Shortlisted for ${collectionKey === "arka" ? "Arka" : "Namrata"}`
+        );
+      }
+
+      function getItemsForTab(tab) {
+        if (tab === "arka") return { collectionKey: "arka", items: WATCH_DATA.arka };
+        if (tab === "namrata") return { collectionKey: "namrata", items: WATCH_DATA.namrata };
+        if (tab === "shortlist-arka") {
+          return {
+            collectionKey: "arka",
+            items: WATCH_DATA.arka.filter((w) => liked.arka.includes(w.id))
+          };
+        }
+        return {
+          collectionKey: "namrata",
+          items: WATCH_DATA.namrata.filter((w) => liked.namrata.includes(w.id))
+        };
+      }
+
+      function renderActiveTab() {
+        tabButtons.forEach((btn) => {
+          btn.setAttribute("aria-selected", btn.dataset.tab === activeTab ? "true" : "false");
+        });
+
+        const meta = TAB_META[activeTab];
+        const { collectionKey, items } = getItemsForTab(activeTab);
+
+        collectionTitle.textContent = meta.title;
+        collectionSubtitle.textContent = meta.subtitle;
+        collectionPill.textContent = `${items.length} ${items.length === 1 ? "watch" : "watches"}`;
+
+        watchContainer.innerHTML = "";
+
+        if (items.length === 0) {
+          const targetTab = collectionKey === "arka" ? "arka" : "namrata";
+          const targetLabel = collectionKey === "arka" ? "Browse For Arka" : "Browse For Namrata";
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.innerHTML = `
+            <div class="empty-icon">${createHeartIcon(false)}</div>
+            <h3 class="empty-title">No watches shortlisted yet</h3>
+            <p class="empty-text">No watches shortlisted yet. Click the heart icon on any watch in ${collectionKey === "arka" ? "For Arka" : "For Namrata"} to add it here.</p>
+          `;
+          const cta = document.createElement("button");
+          cta.type = "button";
+          cta.className = "empty-cta";
+          cta.textContent = `${targetLabel} →`;
+          cta.addEventListener("click", () => {
+            activeTab = targetTab;
+            renderActiveTab();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+          empty.appendChild(cta);
+          watchContainer.appendChild(empty);
+          return;
+        }
+
+        items.forEach((watch, index) => {
+          const isLiked = liked[collectionKey].includes(watch.id);
+          const card = document.createElement("article");
+          card.className = `watch-card${isLiked ? " is-liked" : ""}`;
+          card.id = `watch-${watch.id}`;
+
+          // Header
+          const header = document.createElement("div");
+          header.className = "card-header";
+
+          const titleGroup = document.createElement("div");
+          titleGroup.className = "card-title-group";
+          titleGroup.innerHTML = `
+            <div class="card-index-row">
+              <span class="watch-index">${String(index + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}</span>
+              <span class="model-badge">${watch.model}</span>
+            </div>
+            <h3 class="watch-name">${watch.name}</h3>
+            <p class="watch-description">${watch.description}</p>
+          `;
+
+          const actions = document.createElement("div");
+          actions.className = "card-actions";
+
+          const heartBtn = document.createElement("button");
+          heartBtn.type = "button";
+          heartBtn.className = "heart-btn";
+          heartBtn.setAttribute("aria-pressed", isLiked ? "true" : "false");
+          heartBtn.setAttribute(
+            "aria-label",
+            isLiked ? `Remove ${watch.name} from shortlist` : `Add ${watch.name} to shortlist`
+          );
+          heartBtn.innerHTML = `${createHeartIcon(isLiked)}<span>${isLiked ? "Shortlisted" : "Shortlist"}</span>`;
+          heartBtn.addEventListener("click", () => toggleLike(collectionKey, watch.id));
+
+          const linkBtn = document.createElement("a");
+          linkBtn.className = "view-product-btn";
+          linkBtn.href = watch.url;
+          linkBtn.target = "_blank";
+          linkBtn.rel = "noopener noreferrer";
+          linkBtn.textContent = "Details ↗";
+          linkBtn.title = "Open original Titan listing";
+
+          actions.appendChild(heartBtn);
+          actions.appendChild(linkBtn);
+          header.appendChild(titleGroup);
+          header.appendChild(actions);
+
+          // Specs Grid
+          const specs = document.createElement("div");
+          specs.className = "specs-grid";
+          specs.innerHTML = `
+            <div class="spec-item">
+              <span class="spec-label">Strap Material</span>
+              <span class="spec-value">${watch.strapMaterial}</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Strap Color</span>
+              <span class="spec-value">
+                <span class="color-swatch" style="background: ${getSwatchStyle(watch.strapColor)};"></span>
+                ${watch.strapColor}
+              </span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Dial Color</span>
+              <span class="spec-value">
+                <span class="color-swatch" style="background: ${getSwatchStyle(watch.dialColor)};"></span>
+                ${watch.dialColor}
+              </span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Dial Shape</span>
+              <span class="spec-value">${watch.dialShape}</span>
+            </div>
+          `;
+
+          // Gallery
+          const galleryLabelRow = document.createElement("div");
+          galleryLabelRow.className = "gallery-label-row";
+          galleryLabelRow.innerHTML = `
+            <span class="gallery-label">Product Gallery (${watch.images.length} photos)</span>
+            <span class="gallery-hint">Click any angle to enlarge</span>
+          `;
+
+          const galleryGrid = document.createElement("div");
+          galleryGrid.className = "gallery-grid";
+
+          watch.images.forEach((imgUrl, imgIdx) => {
+            const tile = document.createElement("div");
+            tile.className = "image-tile";
+            tile.tabIndex = 0;
+            tile.setAttribute("role", "button");
+            tile.setAttribute("aria-label", `Enlarge photo ${imgIdx + 1} of ${watch.name}`);
+
+            const img = document.createElement("img");
+            img.src = imgUrl;
+            img.alt = `${watch.name} (${watch.model}) — view ${imgIdx + 1}`;
+            img.loading = "lazy";
+            img.addEventListener("error", () => {
+              tile.innerHTML = "";
+              tile.style.cursor = "default";
+              tile.appendChild(createFallbackElement(imgUrl, `Angle ${imgIdx + 1} unavailable`));
+            });
+
+            const tag = document.createElement("span");
+            tag.className = "angle-tag";
+            tag.textContent = `${imgIdx + 1}`;
+
+            tile.appendChild(img);
+            tile.appendChild(tag);
+
+            const openHandler = () => openLightbox(watch, imgIdx);
+            tile.addEventListener("click", openHandler);
+            tile.addEventListener("keydown", (e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openHandler();
+              }
+            });
+
+            galleryGrid.appendChild(tile);
+          });
+
+          card.appendChild(header);
+          card.appendChild(specs);
+          card.appendChild(galleryLabelRow);
+          card.appendChild(galleryGrid);
+          watchContainer.appendChild(card);
+        });
+      }
+
+      function renderLightbox() {
+        const { images, index, title, model, productUrl } = lightboxState;
+        const currentUrl = images[index];
+
+        lightboxWatchName.textContent = `${title} — ${model}`;
+        lightboxCounter.textContent = `${index + 1} / ${images.length}`;
+        lightboxOriginalLink.href = currentUrl;
+        lightboxProductLink.href = productUrl || "#";
+
+        lightboxImgWrap.innerHTML = "";
+        const img = document.createElement("img");
+        img.src = currentUrl;
+        img.alt = `${title} (${model}) — full view ${index + 1}`;
+        img.addEventListener("error", () => {
+          lightboxImgWrap.innerHTML = "";
+          lightboxImgWrap.appendChild(createFallbackElement(currentUrl, "Could not load image directly from Titan CDN."));
+        });
+        lightboxImgWrap.appendChild(img);
+
+        lightboxDots.innerHTML = "";
+        images.forEach((_, dotIdx) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = `lightbox-dot${dotIdx === index ? " is-active" : ""}`;
+          dot.setAttribute("aria-label", `View image ${dotIdx + 1}`);
+          dot.addEventListener("click", () => {
+            lightboxState.index = dotIdx;
+            renderLightbox();
+          });
+          lightboxDots.appendChild(dot);
+        });
+
+        const showNav = images.length > 1;
+        lightboxPrev.style.display = showNav ? "inline-flex" : "none";
+        lightboxNext.style.display = showNav ? "inline-flex" : "none";
+      }
+
+      function openLightbox(watch, startIndex) {
+        lightboxState = {
+          open: true,
+          images: watch.images,
+          index: startIndex,
+          title: watch.name,
+          model: watch.model,
+          productUrl: watch.url
+        };
+        lightbox.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+        renderLightbox();
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        lightboxState.open = false;
+        lightbox.classList.remove("is-open");
+        document.body.style.overflow = "";
+      }
+
+      function stepLightbox(delta) {
+        if (!lightboxState.open || lightboxState.images.length <= 1) return;
+        const len = lightboxState.images.length;
+        lightboxState.index = (lightboxState.index + delta + len) % len;
+        renderLightbox();
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTab = btn.dataset.tab;
+          renderActiveTab();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightboxPrev.addEventListener("click", () => stepLightbox(-1));
+      lightboxNext.addEventListener("click", () => stepLightbox(1));
+
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox || e.target.classList.contains("lightbox-stage")) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (!lightboxState.open) return;
+        if (e.key === "Escape") {
+          closeLightbox();
+        } else if (e.key === "ArrowLeft") {
+          stepLightbox(-1);
+        } else if (e.key === "ArrowRight") {
+          stepLightbox(1);
+        }
+      });
+
+      const shareShortlistBtn = document.getElementById("shareShortlistBtn");
+      shareShortlistBtn.addEventListener("click", () => {
+        const totalLiked = liked.arka.length + liked.namrata.length;
+        const base = window.location.href.split("#")[0];
+        const shareUrl = base + buildShareHash(liked);
+
+        const finishCopy = (ok) => {
+          if (totalLiked === 0) {
+            showToast("Link copied (shortlist is currently empty)");
+          } else if (ok) {
+            showToast(`Copied shareable link with ${totalLiked} shortlisted ${totalLiked === 1 ? "watch" : "watches"}`);
+          } else {
+            showToast("Copy unavailable — share the address bar URL directly");
+          }
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareUrl).then(() => finishCopy(true)).catch(() => {
+            try {
+              const temp = document.createElement("textarea");
+              temp.value = shareUrl;
+              temp.setAttribute("readonly", "");
+              temp.style.position = "fixed";
+              temp.style.opacity = "0";
+              document.body.appendChild(temp);
+              temp.select();
+              const ok = document.execCommand("copy");
+              document.body.removeChild(temp);
+              finishCopy(ok);
+            } catch (e) {
+              finishCopy(false);
+            }
+          });
+        } else {
+          try {
+            const temp = document.createElement("textarea");
+            temp.value = shareUrl;
+            temp.setAttribute("readonly", "");
+            temp.style.position = "fixed";
+            temp.style.opacity = "0";
+            document.body.appendChild(temp);
+            temp.select();
+            const ok = document.execCommand("copy");
+            document.body.removeChild(temp);
+            finishCopy(ok);
+          } catch (e) {
+            finishCopy(false);
+          }
+        }
+      });
+
+      syncUrlHash(liked);
+      updateCounts();
+      renderActiveTab();
+
+      if (initialLikes.loadedFromLink) {
+        const total = liked.arka.length + liked.namrata.length;
+        showToast(`Loaded ${total} shortlisted ${total === 1 ? "watch" : "watches"} from shared link`);
+      }
+    })();
+  </script>
+</body>
+</html>
